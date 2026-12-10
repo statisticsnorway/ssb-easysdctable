@@ -1,5 +1,7 @@
 # Comparison: html preview links 
 
+#### [ProtectTableTest_2026-12-10.html](https://htmlpreview.github.io/?https://github.com/statisticsnorway/ssb-easysdctable/blob/master/comparison/ProtectTableTest_2026-12-10.html)
+
 #### [ProtectTableTest_2026-05-29.html (sdcTable 0.34.0 with sdcHierarchies 0.23.1)](https://htmlpreview.github.io/?https://github.com/statisticsnorway/ssb-easysdctable/blob/master/comparison/ProtectTableTest_2026-05-29.html)
 
 #### [ProtectTableTest_2026-05-11.html (sdcTable 0.34.0 with sdcHierarchies 0.23.0)](https://htmlpreview.github.io/?https://github.com/statisticsnorway/ssb-easysdctable/blob/master/comparison/ProtectTableTest_2026-05-11.html)
